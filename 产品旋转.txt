@@ -1,0 +1,29 @@
+主提示词（Workbuddy 直接复制）
+
+版本 1｜流畅旋转 3D 产品
+photorealistic 3D render of this sneaker, mid-air slow spinning rotation, floating in mid air, clean pure solid white background, soft studio lighting, premium product photography, sharp details, shoe texture preserved, high resolution, 8k, cinematic soft shadow, no distortion, keep the original shoe shape and color exactly
+版本 2｜潮牌质感
+3D product shot of the original sneaker, suspended and slowly rotating in mid-air, studio soft light, pure matte white background, subtle soft drop shadow, hyperrealistic, retain every original design detail of the shoe, no deformation, commercial fashion advertising, ultra clear
+关键指令拆解（必加）
+
+• keep the original shoe shape and color exactly：保留原鞋版型颜色（最重要！防止 AI 乱改鞋子）
+
+• slow spinning rotation, floating mid-air：悬空缓慢旋转
+
+• pure solid white background：纯白底
+
+• soft studio lighting：影棚柔光，不爆白
+
+• no distortion：避免扭曲变形
+
+小技巧
+
+• 上传全部多角度原图，勾选「参考图强匹配」（高权重，≥ 0.75），不然容易把鞋子改样；
+
+• 不要写太快旋转，容易糊，用 slow spinning；
+
+• 想要动态拖影版再加：slight motion blur on the spinning edge（旋转边缘轻微动态模糊）。
+
+极简短版
+hyperrealistic commercial 3D render, this sneaker floating mid-air slowly rotating, pure white background, studio soft light, strictly preserve the shoe’s original shape, texture and color, sharp, high detail, 8k
+需要我再给一版带高级灰柔光底的备选提示词吗？
